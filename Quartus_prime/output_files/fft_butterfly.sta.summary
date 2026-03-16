@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'counter:c2|count[23]'
+Slack : -5.072
+TNS   : -458.152
+
+Type  : Slow 1100mV 85C Model Setup 'fastclk'
+Slack : -3.767
+TNS   : -32.368
+
+Type  : Slow 1100mV 85C Model Hold 'fastclk'
+Slack : 0.378
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'counter:c2|count[23]'
+Slack : 0.711
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'fastclk'
+Slack : -0.395
+TNS   : -12.757
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'counter:c2|count[23]'
+Slack : -0.394
+TNS   : -89.854
+
+Type  : Slow 1100mV 0C Model Setup 'counter:c2|count[23]'
+Slack : -5.095
+TNS   : -456.024
+
+Type  : Slow 1100mV 0C Model Setup 'fastclk'
+Slack : -3.640
+TNS   : -34.221
+
+Type  : Slow 1100mV 0C Model Hold 'fastclk'
+Slack : 0.355
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'counter:c2|count[23]'
+Slack : 0.677
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'fastclk'
+Slack : -0.413
+TNS   : -13.555
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'counter:c2|count[23]'
+Slack : -0.394
+TNS   : -86.796
+
+Type  : Fast 1100mV 85C Model Setup 'fastclk'
+Slack : -2.990
+TNS   : -10.346
+
+Type  : Fast 1100mV 85C Model Setup 'counter:c2|count[23]'
+Slack : -2.532
+TNS   : -219.413
+
+Type  : Fast 1100mV 85C Model Hold 'fastclk'
+Slack : 0.187
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'counter:c2|count[23]'
+Slack : 0.342
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'fastclk'
+Slack : -0.405
+TNS   : -2.526
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'counter:c2|count[23]'
+Slack : -0.115
+TNS   : -2.966
+
+Type  : Fast 1100mV 0C Model Setup 'fastclk'
+Slack : -2.483
+TNS   : -9.077
+
+Type  : Fast 1100mV 0C Model Setup 'counter:c2|count[23]'
+Slack : -2.337
+TNS   : -196.866
+
+Type  : Fast 1100mV 0C Model Hold 'fastclk'
+Slack : 0.179
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'counter:c2|count[23]'
+Slack : 0.303
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'fastclk'
+Slack : -0.412
+TNS   : -2.536
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'counter:c2|count[23]'
+Slack : -0.050
+TNS   : -0.856
+
+------------------------------------------------------------

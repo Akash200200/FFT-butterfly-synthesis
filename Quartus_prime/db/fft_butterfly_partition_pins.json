@@ -1,0 +1,85 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "LED[0]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[1]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[2]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[3]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[4]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[5]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[6]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[7]",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "ready",
+					"strict" : false
+				},
+				{
+					"name" : "fastclk",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[0]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[1]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[2]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[3]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[4]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[5]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[6]",
+					"strict" : false
+				},
+				{
+					"name" : "sw_inp[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
